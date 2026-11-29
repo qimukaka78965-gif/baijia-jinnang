@@ -1,0 +1,49 @@
+百家锦囊 · baijia-jinnang-zh — 许可说明
+================================================
+
+本项目由三部分组成，版权状态分别如下。使用前请按对应部分遵守。
+
+一、古籍原文（references/original/）——公有领域
+------------------------------------------------
+所收录的先秦两汉典籍原文（含《易经》群经、儒墨道法名阴阳纵横杂兵诸家文本），
+均为年代久远的古代文献，属公有领域（Public Domain），可自由收录、引用、传播。
+各文件来源见 references/guides/copyright-and-sources.md 与 references/toc.json。
+底本以繁体公版电子文本照录，异体字、通假字保留原貌，不改字句。
+
+二、原创讲解、框架、指南（references/guides/、SKILL.md）——MIT 许可
+----------------------------------------------------------------
+本项目中的白话讲解、道—法—术分析框架、五条元逻辑、七步模板、场景速查、
+精读卡、危机话术、误区清单等，均为本项目原创撰写，采用 MIT 许可：
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+  THE SOFTWARE.
+
+三、脚本（scripts/）——MIT 许可
+----------------------------
+scripts/ 下的检索与维护脚本同样采用上述 MIT 许可。
+
+四、明确不含的内容
+------------------
+本项目不收录任何现代学者的白话译注本译文、现代点校本断句、现代英译本，
+亦不含任何电话号码或特定地区机构信息。详见 copyright-and-sources.md 的版权红线。
+
+五、免责声明
+------------
+本项目仅供文化研读与思想参考，涉及谋略、心理、法律、医疗等内容请以当地
+专业人士与最新信息为准，责任自负；不构成专业心理咨询、法律或医疗建议。
+危机信号以接住情绪、引导求助为最高优先级。
